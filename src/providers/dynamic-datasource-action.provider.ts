@@ -17,9 +17,7 @@ import {
   SetupDatasourceFn,
 } from '../types';
 
-export class DynamicDatasourceActionProvider
-  implements Provider<SetupDatasourceFn>
-{
+export class DynamicDatasourceActionProvider implements Provider<SetupDatasourceFn> {
   constructor(
     @inject(CoreBindings.APPLICATION_INSTANCE)
     private application: RestApplication,
@@ -74,9 +72,7 @@ export class DynamicDatasourceActionProvider
     downstreamGroups: RestMiddlewareGroups.FIND_ROUTE,
   }),
 )
-export class DynamicDatasourceMiddlewareProvider
-  implements Provider<Middleware>
-{
+export class DynamicDatasourceMiddlewareProvider implements Provider<Middleware> {
   constructor(
     @inject(DynamicDatasourceBindings.DYNAMIC_DATASOURCE_ACTION)
     private readonly setupDatasource: SetupDatasourceFn,
