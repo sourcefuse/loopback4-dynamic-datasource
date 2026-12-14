@@ -1,3 +1,22 @@
+# [4.0.0](https://github.com/sourcefuse/loopBack4-dynamic-datasource/compare/v3.0.0...v4.0.0) (2026-12-14)
+
+
+### Bug Fixes
+
+* **ci-cd:** bump github actions to node 24 runtimes ([5606201](https://github.com/sourcefuse/loopBack4-dynamic-datasource/commit/5606201d216b8b915ce1f8935148c21293591b3e)), closes [#27](https://github.com/sourcefuse/loopBack4-dynamic-datasource/issues/27)
+
+
+### Features
+
+* **chore:** add node 26 and typescript 7 support ([af54450](https://github.com/sourcefuse/loopBack4-dynamic-datasource/commit/af54450ecd160b7bec5d17261407760cc06a899e)), closes [#31](https://github.com/sourcefuse/loopBack4-dynamic-datasource/issues/31)
+
+
+### BREAKING CHANGES
+
+* **chore:** Node.js 20 is no longer supported; engines.node is now
+22 || 24 || 26. The package is built with the TypeScript 7 native
+compiler and @loopback/build 13.
+
 # [3.0.0](https://github.com/sourcefuse/loopBack4-dynamic-datasource/compare/v2.0.1...v3.0.0) (2025-09-08)
 
 
