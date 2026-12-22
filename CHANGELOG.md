@@ -1,3 +1,10 @@
+# [4.1.0](https://github.com/sourcefuse/loopBack4-dynamic-datasource/compare/v4.0.0...v4.1.0) (2026-12-22)
+
+
+### Features
+
+* **deps:** upgrade to loopback 8 ([c3b9e93](https://github.com/sourcefuse/loopBack4-dynamic-datasource/commit/c3b9e939e9ad2aa9b8c8a241ad975c3cad195657)), closes [#34](https://github.com/sourcefuse/loopBack4-dynamic-datasource/issues/34)
+
 # [4.0.0](https://github.com/sourcefuse/loopBack4-dynamic-datasource/compare/v3.0.0...v4.0.0) (2026-12-14)
 
 
